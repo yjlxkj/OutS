@@ -22,10 +22,6 @@
 
 ![剖析报告](docs/screenshot-analysis-report-1.png)
 
-报告可一键导出为长图分享：
-
-![剖析报告长图导出](docs/screenshot-analysis-report-export.png)
-
 ---
 
 ## 功能
