@@ -9,11 +9,27 @@
 
 ## 截图
 
-「剖析对话」生成的结构化会诊报告（可一键导出为长图）：
+**多模态对话**（上传图片 + 深度思考，思考用时实时显示）与**设置面板**（API 配置热生效，支持任意 OpenAI 兼容接口）：
 
-![剖析报告 1](docs/screenshot-analysis-report-1.png)
+<table>
+  <tr>
+    <td width="62%"><img src="docs/screenshot-image-chat.png" alt="多模态对话：上传图片 + 深度思考" /></td>
+    <td width="38%"><img src="docs/screenshot-settings.png" alt="设置面板：配置热生效" /></td>
+  </tr>
+</table>
 
-![剖析报告 2](docs/screenshot-analysis-report-2.png)
+**「剖析对话」**：汇总用户全部原话，按「事实分层 → 动机考古 → 一致镜 → 相反镜 → 两镜对质」生成结构化会诊报告：
+
+<table>
+  <tr>
+    <td width="50%"><img src="docs/screenshot-analysis-report-1.png" alt="剖析报告 1" /></td>
+    <td width="50%"><img src="docs/screenshot-analysis-report-2.png" alt="剖析报告 2" /></td>
+  </tr>
+</table>
+
+报告可一键导出为长图分享：
+
+![剖析报告长图导出](docs/screenshot-analysis-report-export.png)
 
 ---
 
